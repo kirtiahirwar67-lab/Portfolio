@@ -1,0 +1,22 @@
+ @keyframes circleMovement{
+        0%{
+            top:1%;
+            left:5%;
+
+        }
+        30%{
+            top:5%;
+            left:90%
+
+        }
+        60%{
+            top:90%;
+            left:10%;
+
+        }
+        100%{
+            top:95%;
+            left:90%;
+
+        }
+    }

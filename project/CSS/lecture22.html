@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style> 
+    :root {
+        --primary-color: brown;
+        --custom-width:300px;
+        /* we can use anywhere by writing var(--primary-color) */
+    }
+    .container{
+        background-color: beige;
+        height:600px;
+        border: 2px solid black;
+        /* margin:2px; */
+        display: flex;
+        justify-content: center;
+    }
+    .box{
+        /* --primary-color: brown; */
+        background-color: cadetblue;
+        width:330px;
+        height:330px;
+        /* border:2px solid black var(--primary-color); */
+        /* primary color use */
+        border:2px solid black;
+        margin:4px;
+        padding: 4px;
+        align-items: center;
+        /* box-shadow: 10px 20px red; */
+        /* 1st value -> horizontal offset
+        2nd value -> vertical offset
+        3rd value -> blur radius
+        4th value -> spread radius
+        color -> shadow color
+         */
+        /* box-shadow:10px 20px 10px 50px blueviolet */
+        /* box-shadow:inset 10px 10px 5px 5px black;  shadow inside */
+        /* box-shadow:10px 10px 5px 5px burlywood  ; */
+        /* 2 color ki bhi shadow kr skte h */
+
+        /* box-shadow: 10px 20px var(--primary-color); */
+
+    }
+    #head1{
+        /* text-shadow: 1px 10px 2px blueviolet; */
+        /* 1.left right
+        2.top bottom
+        3.blur */
+        /* text-shadow: yellow 10px 16px 3px; */
+        /* text-shadow: white 10px 15px; */
+        /* text-shadow: 5px 5px; */
+        /* hw : multiple text shadow add krna hai ek text par */
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="box">
+            <img src="kirti.jpg" width="200px" height="200px" alt="">
+            <h2 id="head1">Welcome to Codehelp</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Laudantium amet fugiat vitae, molestiae commodi illum </p>
+
+        </div>
+
+    </div>
+</body>
+</html>

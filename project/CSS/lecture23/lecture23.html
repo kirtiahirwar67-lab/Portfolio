@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animations ka gyaan</title>
+    <link rel="stylesheet" href="lecture23.css">
+</head>
+<style>
+    *{
+        margin:0px;
+        padding:0px;
+        box-sizing:border-box ;
+    }
+    .container{
+        width: 100vw;
+        height: 100vh;
+        background-color: beige;
+        border: 5px solid black;
+    }
+    .box{
+        width:100px;
+        height:80px;
+        background-color: darkolivegreen;
+        border-radius: 10px;
+        margin:10px;
+        border: 2px solid black;
+        position: relative;
+        animation-name: rightMovement;
+        animation-duration: 5s;
+        /* animation-duration: infinite; */
+        /* animation-iteration-count: 2; */
+        /* animation-delay: 2s; */
+        /* animation-timing-function: linear;
+        //same speed */
+        /* animation-timing-function: ease-in;
+        speed increase hoti jati hai */
+        /* animation-timing-function: ease-out;
+        speed kam hoti jati hai */
+        /* animation-timing-function: cubic-bezier(0.19, 1, 0.22, 1); */
+        /* animation-timing-function: linear; */
+        /* animation-direction: reverse; */
+        /* animation-direction: alternate-reverse; */
+        /* animation-fill-mode: forwards; 
+        animation-fill-mode: backwards; */
+        /* @keyframes duration | easing-function | delay | iteration-count|
+        direction | fill-mode | play-state | name */
+        animation: 5s linear 1s infinite alternate none running rightMovement;
+
+
+    }
+    @keyframes rightMovement{
+        from{ top:0;
+            left:0;
+
+        }
+        to{ top:0;
+            left: 1400px;
+
+        }
+        
+    }
+    #box2{
+        width:100px;
+        height:80px;
+        background-color: darkolivegreen;
+        border-radius: 10px;
+        margin:10px;
+        border: 2px solid black;
+        position: relative;
+        animation-name: leftMovement;
+        animation-duration: 5s;
+        animation-fill-mode: forwards;
+        
+         }
+         @keyframes leftMovement{
+            
+        from{ top:0px;
+            left:1350;
+
+        }
+        to{ top:600;
+            left: 0px;
+
+        } }
+        
+        #circle{
+            width:50px;
+        height:50px;
+        background-color: white;
+        border-radius: 50px;
+        margin:10px;
+        border: 2px solid black;
+        position: relative;
+        top:30%;
+        left:40%;
+        animation-name: circleMovement;
+        animation: 5s ease-in-out 0s infinite alternate none running cricleMovement;
+
+
+
+        }
+         
+         @keyframes circleMovement{
+        0%{
+            top:1%;
+            left:5%;
+
+        }
+        30%{
+            top:5%;
+            left:90%
+
+        }
+        60%{
+            top:90%;
+            left:10%;
+
+        }
+        100%{
+            top:95%;
+            left:90%;
+
+        }
+    }
+
+
+</style>
+
+<body>
+    <div class="container">
+        <div class="box">
+
+        </div>
+        <div  id="box2">
+
+        </div>
+        <div id="circle"></div>
+        
+    </div>
+</body>
+</html>
